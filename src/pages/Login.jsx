@@ -47,7 +47,7 @@ export default function Login() {
         </div>
 
         <div className="hero-art">
-          <div className="frame"><img className="art" src="/doctor-care.jpg" alt="Doctor in a white coat" /></div>
+          <div className="frame"><img className="art" src={`${import.meta.env.BASE_URL}doctor-care.jpg`} alt="Doctor in a white coat" /></div>
           {featured && <div className="glass float"><b>{featured.name}</b><span>{featured.specialty}</span></div>}
           <span className="heart" aria-hidden="true">♥</span>
         </div>

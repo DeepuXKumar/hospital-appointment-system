@@ -14,6 +14,10 @@ npm run preview    # serve the production build
 
 Requires Node.js 18 or newer.
 
+## Deploy to GitHub Pages
+
+Push to the `main` or `master` branch to build and deploy the site. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
+
 ## Demo accounts
 
 | Role    | Email                | Password   |
